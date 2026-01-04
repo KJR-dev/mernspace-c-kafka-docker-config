@@ -18,3 +18,6 @@ Publish a message to Kafka topic
 
 Check messages in a topic
 ./kafka-console-consumer.sh --bootstrap-server localhost:9092 --topic product --from-beginning
+
+./kafka-get-offsets.sh --bootstrap-server localhost:9092 --topic product
+./kafka-console-consumer.sh --bootstrap-server localhost:9092 --topic product --from-beginning --partition 2
