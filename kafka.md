@@ -20,4 +20,7 @@ Check messages in a topic
 ./kafka-console-consumer.sh --bootstrap-server localhost:9092 --topic product --from-beginning
 
 ./kafka-get-offsets.sh --bootstrap-server localhost:9092 --topic product
-./kafka-console-consumer.sh --bootstrap-server localhost:9092 --topic product --from-beginning --partition 2
+./kafka-console-consumer.sh --bootstrap-server localhost:9092 --topic product --from-beginning --partition 0
+
+### Generate random CLUSTER_ID
+node -e "console.log(require('crypto').randomUUID().replace(/-/g, ''))"
